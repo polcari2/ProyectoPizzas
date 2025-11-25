@@ -1,0 +1,19 @@
+=========================================
+           SABOR SISTEMAS
+           BOLETA DE VENTA N° 15
+=========================================
+FECHA: 23/11/2025 22:36:25
+VENDEDOR: paul@gmail.com
+-----------------------------------------
+CLIENTE: Paul Apaza Chambi
+DNI: 12345678
+METODO DE PAGO: Efectivo
+-----------------------------------------
+DETALLES DE LA VENTA:
+PRODUCTO             CANT.    P.UNIT.    SUBTOTAL  
+-----------------------------------------
+hawaiiana            3        20.00      60.00     
+-----------------------------------------
+MONTO TOTAL: 60.00
+=========================================
+       ¡GRACIAS POR SU COMPRA!
